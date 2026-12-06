@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import './App.css'
-import { checkHealth, getDocument, listDocuments, reviewDocument, structureDocument, uploadDocument } from './api'
+import { DEMO, checkHealth, exportUrl, getDocument, listDocuments, reviewDocument, structureDocument, uploadDocument } from './api'
 import DocumentDetail from './components/DocumentDetail'
 import DocumentList from './components/DocumentList'
 import ErrorBoundary from './components/ErrorBoundary'
@@ -206,7 +206,7 @@ export default function App() {
             <h1>Invoice Review</h1>
             <span className={`engine-pill ${apiOnline === false ? 'offline' : ''}`}>
               <span className="pulse" />
-              {apiOnline === false ? 'API offline' : 'Claude vision extraction'}
+              {apiOnline === false ? 'API offline' : DEMO ? 'Live demo · sample data' : 'Claude vision extraction'}
             </span>
             <span className="subtitle">• Classify → extract → validate → review</span>
           </div>
@@ -215,7 +215,7 @@ export default function App() {
             <div className="export-group">
               <span>Export accepted:</span>
               {EXPORTS.map(([label, file]) => (
-                <a key={file} className="chip-button" href={`/api/export/${file}`} download>
+                <a key={file} className="chip-button" href={exportUrl(file)} download>
                   {label}
                 </a>
               ))}

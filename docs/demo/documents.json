@@ -1,0 +1,4761 @@
+[
+ {
+  "id": "invoice_000",
+  "source_filename": "invoice_000.pdf",
+  "doc_type": "invoice",
+  "classification_confidence": 0.99,
+  "document_kind": "invoice",
+  "status": "accepted",
+  "validation_issues": [
+   {
+    "rule": "optional_field_missing",
+    "field": "due_date",
+    "message": "due_date isn't on the document; left empty",
+    "severity": "info"
+   }
+  ],
+  "created_at": "2026-11-01T09:00:00",
+  "resolved_at": "2026-11-01T09:00:00",
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_000/page_001.jpg"
+  ],
+  "vendor_name": "Brightline Consulting Group",
+  "invoice_number": "INV-2024005",
+  "invoice_date": "2026-08-21",
+  "due_date": null,
+  "subtotal": 1828.44,
+  "tax": 0.0,
+  "total_due": 1828.44,
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "IT support retainer",
+    "quantity": 1.0,
+    "unit_price": 736.0,
+    "line_total": 736.0
+   },
+   {
+    "description": "Marketing campaign management",
+    "quantity": 1.0,
+    "unit_price": 1092.44,
+    "line_total": 1092.44
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "220 Market St, Suite 900, San Francisco, CA 94105"
+   },
+   {
+    "label": "Bill to",
+    "value": "Harlow & Finch LLC, 200 Corporate Dr, Columbus, OH 43215"
+   },
+   {
+    "label": "Note",
+    "value": "Thank you for your business."
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Brightline Consulting Group",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024005",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-08-21",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": null,
+    "confidence": 0.1,
+    "page": null
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "IT support retainer",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 736.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 736.0,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Marketing campaign management",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 1092.44,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 1092.44,
+      "confidence": 0.97,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 1828.44,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "tax": {
+    "value": 0.0,
+    "confidence": 0.96,
+    "page": 1
+   },
+   "total_due": {
+    "value": 1828.44,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "currency": {
+    "value": "USD",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "220 Market St, Suite 900, San Francisco, CA 94105"
+    },
+    {
+     "label": "Bill to",
+     "value": "Harlow & Finch LLC, 200 Corporate Dr, Columbus, OH 43215"
+    },
+    {
+     "label": "Note",
+     "value": "Thank you for your business."
+    }
+   ]
+  },
+  "start_unstructured": false
+ },
+ {
+  "id": "invoice_001",
+  "source_filename": "invoice_001.pdf",
+  "doc_type": "invoice",
+  "classification_confidence": 0.99,
+  "document_kind": "invoice",
+  "status": "accepted",
+  "validation_issues": [],
+  "created_at": "2026-11-02T09:01:00",
+  "resolved_at": "2026-11-02T09:01:00",
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_001/page_001.jpg"
+  ],
+  "vendor_name": "Brightline Consulting Group",
+  "invoice_number": "INV-2024012",
+  "invoice_date": "2026-05-25",
+  "due_date": "2026-06-09",
+  "subtotal": 1789.61,
+  "tax": 0.0,
+  "total_due": 1789.61,
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Warehouse pallet storage",
+    "quantity": 5.0,
+    "unit_price": 24.5,
+    "line_total": 122.5
+   },
+   {
+    "description": "Widget assembly, model A-12",
+    "quantity": 1.0,
+    "unit_price": 4.46,
+    "line_total": 4.46
+   },
+   {
+    "description": "Print run - business cards (500ct)",
+    "quantity": 2.0,
+    "unit_price": 39.9,
+    "line_total": 79.8
+   },
+   {
+    "description": "Replacement HVAC filter",
+    "quantity": 9.0,
+    "unit_price": 15.71,
+    "line_total": 141.39
+   },
+   {
+    "description": "Custom bracket, stainless steel",
+    "quantity": 11.0,
+    "unit_price": 11.11,
+    "line_total": 122.21
+   },
+   {
+    "description": "Network switch, 24-port",
+    "quantity": 5.0,
+    "unit_price": 263.85,
+    "line_total": 1319.25
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "220 Market St, Suite 900, San Francisco, CA 94105"
+   },
+   {
+    "label": "Bill to",
+    "value": "BlueGate Retail Inc., 901 Commerce Sq, Charlotte, NC 28202"
+   },
+   {
+    "label": "Note",
+    "value": "Thank you for your business."
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Brightline Consulting Group",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024012",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-05-25",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": "2026-06-09",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "Warehouse pallet storage",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 5.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 24.5,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 122.5,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Widget assembly, model A-12",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 4.46,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 4.46,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Print run - business cards (500ct)",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 2.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 39.9,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 79.8,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Replacement HVAC filter",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 9.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 15.71,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 141.39,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Custom bracket, stainless steel",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 11.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 11.11,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 122.21,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Network switch, 24-port",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 5.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 263.85,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 1319.25,
+      "confidence": 0.97,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 1789.61,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "tax": {
+    "value": 0.0,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "total_due": {
+    "value": 1789.61,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "currency": {
+    "value": "USD",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "220 Market St, Suite 900, San Francisco, CA 94105"
+    },
+    {
+     "label": "Bill to",
+     "value": "BlueGate Retail Inc., 901 Commerce Sq, Charlotte, NC 28202"
+    },
+    {
+     "label": "Note",
+     "value": "Thank you for your business."
+    }
+   ]
+  },
+  "start_unstructured": true
+ },
+ {
+  "id": "invoice_002",
+  "source_filename": "invoice_002.pdf",
+  "doc_type": "invoice",
+  "classification_confidence": 0.99,
+  "document_kind": "invoice",
+  "status": "accepted",
+  "validation_issues": [],
+  "created_at": "2026-11-03T09:02:00",
+  "resolved_at": "2026-11-03T09:02:00",
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_002/page_001.jpg"
+  ],
+  "vendor_name": "Vertex Hardware Distribution",
+  "invoice_number": "INV-2024017",
+  "invoice_date": "2026-04-18",
+  "due_date": "2026-05-18",
+  "subtotal": 5934.78,
+  "tax": 480.72,
+  "total_due": 6415.5,
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Network switch, 24-port",
+    "quantity": 11.0,
+    "unit_price": 255.9,
+    "line_total": 2814.9
+   },
+   {
+    "description": "IT support retainer",
+    "quantity": 1.0,
+    "unit_price": 832.46,
+    "line_total": 832.46
+   },
+   {
+    "description": "Office chair, ergonomic",
+    "quantity": 10.0,
+    "unit_price": 198.19,
+    "line_total": 1981.9
+   },
+   {
+    "description": "Safety goggles, bulk pack",
+    "quantity": 6.0,
+    "unit_price": 3.31,
+    "line_total": 19.86
+   },
+   {
+    "description": "Widget assembly, model B-7",
+    "quantity": 9.0,
+    "unit_price": 7.49,
+    "line_total": 67.41
+   },
+   {
+    "description": "Warehouse pallet storage",
+    "quantity": 9.0,
+    "unit_price": 24.25,
+    "line_total": 218.25
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "6100 Commerce Dr, Phoenix, AZ 85043"
+   },
+   {
+    "label": "Bill to",
+    "value": "Ridgeline Manufacturing, 55 Industrial Way, Denver, CO 80216"
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Vertex Hardware Distribution",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024017",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-04-18",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": "2026-05-18",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "Network switch, 24-port",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 11.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 255.9,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 2814.9,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "IT support retainer",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 832.46,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "line_total": {
+      "value": 832.46,
+      "confidence": 0.96,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Office chair, ergonomic",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 10.0,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 198.19,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "line_total": {
+      "value": 1981.9,
+      "confidence": 0.96,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Safety goggles, bulk pack",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 6.0,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 3.31,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "line_total": {
+      "value": 19.86,
+      "confidence": 0.96,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Widget assembly, model B-7",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 9.0,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 7.49,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "line_total": {
+      "value": 67.41,
+      "confidence": 0.96,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Warehouse pallet storage",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 9.0,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 24.25,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "line_total": {
+      "value": 218.25,
+      "confidence": 0.95,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 5934.78,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "tax": {
+    "value": 480.72,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "total_due": {
+    "value": 6415.5,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "currency": {
+    "value": "USD",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "6100 Commerce Dr, Phoenix, AZ 85043"
+    },
+    {
+     "label": "Bill to",
+     "value": "Ridgeline Manufacturing, 55 Industrial Way, Denver, CO 80216"
+    }
+   ]
+  },
+  "start_unstructured": false
+ },
+ {
+  "id": "invoice_003_scan",
+  "source_filename": "invoice_003_scan.jpg",
+  "doc_type": "invoice",
+  "classification_confidence": 0.99,
+  "document_kind": "invoice",
+  "status": "accepted",
+  "validation_issues": [],
+  "created_at": "2026-11-04T09:03:00",
+  "resolved_at": "2026-11-04T09:03:00",
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_003_scan/page_001.jpg"
+  ],
+  "vendor_name": "Granite Office Supply Co.",
+  "invoice_number": "INV-2024021",
+  "invoice_date": "2026-07-02",
+  "due_date": "2026-07-17",
+  "subtotal": 44.28,
+  "tax": 2.77,
+  "total_due": 47.05,
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Widget assembly, model B-7",
+    "quantity": 6.0,
+    "unit_price": 7.38,
+    "line_total": 44.28
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "1500 Industrial Pkwy, Austin, TX 78745"
+   },
+   {
+    "label": "Bill to",
+    "value": "Ridgeline Manufacturing, 55 Industrial Way, Denver, CO 80216"
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Granite Office Supply Co.",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024021",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-07-02",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": "2026-07-17",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "Widget assembly, model B-7",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 6.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 7.38,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 44.28,
+      "confidence": 0.97,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 44.28,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "tax": {
+    "value": 2.77,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "total_due": {
+    "value": 47.05,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "currency": {
+    "value": "USD",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "1500 Industrial Pkwy, Austin, TX 78745"
+    },
+    {
+     "label": "Bill to",
+     "value": "Ridgeline Manufacturing, 55 Industrial Way, Denver, CO 80216"
+    }
+   ]
+  },
+  "start_unstructured": false
+ },
+ {
+  "id": "invoice_004",
+  "source_filename": "invoice_004.pdf",
+  "doc_type": "invoice",
+  "classification_confidence": 0.99,
+  "document_kind": "invoice",
+  "status": "accepted",
+  "validation_issues": [],
+  "created_at": "2026-11-05T09:04:00",
+  "resolved_at": "2026-11-05T09:04:00",
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_004/page_001.jpg"
+  ],
+  "vendor_name": "Cobalt Logistics & Freight",
+  "invoice_number": "INV-2024034",
+  "invoice_date": "2026-07-26",
+  "due_date": "2026-09-09",
+  "subtotal": 2253.2,
+  "tax": 197.15,
+  "total_due": 2450.35,
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Widget assembly, model A-12",
+    "quantity": 3.0,
+    "unit_price": 4.44,
+    "line_total": 13.32
+   },
+   {
+    "description": "On-site training session",
+    "quantity": 1.0,
+    "unit_price": 997.48,
+    "line_total": 997.48
+   },
+   {
+    "description": "Marketing campaign management",
+    "quantity": 1.0,
+    "unit_price": 1123.59,
+    "line_total": 1123.59
+   },
+   {
+    "description": "Safety goggles, bulk pack",
+    "quantity": 9.0,
+    "unit_price": 3.38,
+    "line_total": 30.42
+   },
+   {
+    "description": "Freight & handling",
+    "quantity": 1.0,
+    "unit_price": 88.39,
+    "line_total": 88.39
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "900 Harbor Blvd, Long Beach, CA 90802"
+   },
+   {
+    "label": "Bill to",
+    "value": "Ridgeline Manufacturing, 55 Industrial Way, Denver, CO 80216"
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Cobalt Logistics & Freight",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024034",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-07-26",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": "2026-09-09",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "Widget assembly, model A-12",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 3.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 4.44,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 13.32,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "On-site training session",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 997.48,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 997.48,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Marketing campaign management",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 1123.59,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 1123.59,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Safety goggles, bulk pack",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 9.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 3.38,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 30.42,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Freight & handling",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 88.39,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 88.39,
+      "confidence": 0.97,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 2253.2,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "tax": {
+    "value": 197.15,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "total_due": {
+    "value": 2450.35,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "currency": {
+    "value": "USD",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "900 Harbor Blvd, Long Beach, CA 90802"
+    },
+    {
+     "label": "Bill to",
+     "value": "Ridgeline Manufacturing, 55 Industrial Way, Denver, CO 80216"
+    }
+   ]
+  },
+  "start_unstructured": false
+ },
+ {
+  "id": "invoice_005",
+  "source_filename": "invoice_005.pdf",
+  "doc_type": "invoice",
+  "classification_confidence": 0.99,
+  "document_kind": "invoice",
+  "status": "pending_review",
+  "validation_issues": [
+   {
+    "rule": "due_date_not_after_invoice_date",
+    "field": "due_date",
+    "message": "due_date 2026-03-13 is not after invoice_date 2026-03-21",
+    "severity": "error"
+   }
+  ],
+  "created_at": "2026-11-06T09:05:00",
+  "resolved_at": null,
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_005/page_001.jpg"
+  ],
+  "vendor_name": "Copperfield Print & Design",
+  "invoice_number": "INV-2024035",
+  "invoice_date": "2026-03-21",
+  "due_date": "2026-03-13",
+  "subtotal": 5388.16,
+  "tax": 700.46,
+  "total_due": 6088.62,
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Standing desk, adjustable",
+    "quantity": 9.0,
+    "unit_price": 339.77,
+    "line_total": 3057.93
+   },
+   {
+    "description": "Cloud hosting - monthly",
+    "quantity": 1.0,
+    "unit_price": 458.18,
+    "line_total": 458.18
+   },
+   {
+    "description": "Print run - business cards (500ct)",
+    "quantity": 2.0,
+    "unit_price": 37.03,
+    "line_total": 74.06
+   },
+   {
+    "description": "Graphic design - logo package",
+    "quantity": 1.0,
+    "unit_price": 669.13,
+    "line_total": 669.13
+   },
+   {
+    "description": "Custom bracket, stainless steel",
+    "quantity": 4.0,
+    "unit_price": 11.74,
+    "line_total": 46.96
+   },
+   {
+    "description": "Marketing campaign management",
+    "quantity": 1.0,
+    "unit_price": 1081.9,
+    "line_total": 1081.9
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "33 King St W, Toronto, ON M5H 1A1, Canada"
+   },
+   {
+    "label": "Bill to",
+    "value": "Solaris Energy Partners, 18 Innovation Blvd, San Diego, CA 92101"
+   },
+   {
+    "label": "Note",
+    "value": "Thank you for your business."
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Copperfield Print & Design",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024035",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-03-21",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": "2026-03-13",
+    "confidence": 0.93,
+    "page": 1
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "Standing desk, adjustable",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 9.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 339.77,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 3057.93,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Cloud hosting - monthly",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 458.18,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 458.18,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Print run - business cards (500ct)",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 2.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 37.03,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 74.06,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Graphic design - logo package",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 669.13,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 669.13,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Custom bracket, stainless steel",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 4.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 11.74,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 46.96,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Marketing campaign management",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 1081.9,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 1081.9,
+      "confidence": 0.97,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 5388.16,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "tax": {
+    "value": 700.46,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "total_due": {
+    "value": 6088.62,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "currency": {
+    "value": "USD",
+    "confidence": 0.95,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "33 King St W, Toronto, ON M5H 1A1, Canada"
+    },
+    {
+     "label": "Bill to",
+     "value": "Solaris Energy Partners, 18 Innovation Blvd, San Diego, CA 92101"
+    },
+    {
+     "label": "Note",
+     "value": "Thank you for your business."
+    }
+   ]
+  },
+  "start_unstructured": false
+ },
+ {
+  "id": "invoice_006",
+  "source_filename": "invoice_006.pdf",
+  "doc_type": "invoice",
+  "classification_confidence": 0.98,
+  "document_kind": "invoice",
+  "status": "pending_review",
+  "validation_issues": [
+   {
+    "rule": "totals_mismatch",
+    "field": "total_due",
+    "message": "subtotal + tax = 686.70 but total_due is 660.52",
+    "severity": "error"
+   }
+  ],
+  "created_at": "2026-11-07T09:06:00",
+  "resolved_at": null,
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_006/page_001.jpg"
+  ],
+  "vendor_name": "Brightline Consulting Group",
+  "invoice_number": "INV-2024047",
+  "invoice_date": "2026-07-20",
+  "due_date": "2026-08-19",
+  "subtotal": 686.7,
+  "tax": 0.0,
+  "total_due": 660.52,
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Consulting services - project manager",
+    "quantity": 6.0,
+    "unit_price": 114.45,
+    "line_total": 686.7
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "220 Market St, Suite 900, San Francisco, CA 94105"
+   },
+   {
+    "label": "Bill to",
+    "value": "Nimbus Software Co., 500 2nd Ave, Fl 3, Seattle, WA 98104"
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Brightline Consulting Group",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024047",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-07-20",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": "2026-08-19",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "Consulting services - project manager",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 6.0,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 114.45,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "line_total": {
+      "value": 686.7,
+      "confidence": 0.96,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 686.7,
+    "confidence": 0.96,
+    "page": 1
+   },
+   "tax": {
+    "value": 0.0,
+    "confidence": 0.95,
+    "page": 1
+   },
+   "total_due": {
+    "value": 660.52,
+    "confidence": 0.93,
+    "page": 1
+   },
+   "currency": {
+    "value": "USD",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "220 Market St, Suite 900, San Francisco, CA 94105"
+    },
+    {
+     "label": "Bill to",
+     "value": "Nimbus Software Co., 500 2nd Ave, Fl 3, Seattle, WA 98104"
+    }
+   ]
+  },
+  "start_unstructured": true
+ },
+ {
+  "id": "invoice_007_scan",
+  "source_filename": "invoice_007_scan.jpg",
+  "doc_type": "invoice",
+  "classification_confidence": 0.98,
+  "document_kind": "invoice",
+  "status": "accepted",
+  "validation_issues": [],
+  "created_at": "2026-11-08T09:07:00",
+  "resolved_at": "2026-11-08T09:07:00",
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_007_scan/page_001.jpg"
+  ],
+  "vendor_name": "Pixel Forge Studio",
+  "invoice_number": "INV-2024052",
+  "invoice_date": "2026-08-24",
+  "due_date": "2026-09-08",
+  "subtotal": 2966.19,
+  "tax": 593.24,
+  "total_due": 3559.43,
+  "currency": "EUR",
+  "line_items": [
+   {
+    "description": "Safety goggles, bulk pack",
+    "quantity": 7.0,
+    "unit_price": 2.92,
+    "line_total": 20.44
+   },
+   {
+    "description": "On-site training session",
+    "quantity": 1.0,
+    "unit_price": 829.19,
+    "line_total": 829.19
+   },
+   {
+    "description": "Marketing campaign management",
+    "quantity": 1.0,
+    "unit_price": 1193.8,
+    "line_total": 1193.8
+   },
+   {
+    "description": "Printer toner cartridge, black",
+    "quantity": 7.0,
+    "unit_price": 42.09,
+    "line_total": 294.63
+   },
+   {
+    "description": "Replacement HVAC filter",
+    "quantity": 12.0,
+    "unit_price": 13.45,
+    "line_total": 161.4
+   },
+   {
+    "description": "Print run - business cards (500ct)",
+    "quantity": 11.0,
+    "unit_price": 42.43,
+    "line_total": 466.73
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "77 Rue de Rivoli, 75004 Paris, France"
+   },
+   {
+    "label": "Bill to",
+    "value": "Solaris Energy Partners, 18 Innovation Blvd, San Diego, CA 92101"
+   },
+   {
+    "label": "Amount paid",
+    "value": "0.00"
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Pixel Forge Studio",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024052",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-08-24",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": "2026-09-08",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "Safety goggles, bulk pack",
+      "confidence": 0.96,
+      "page": 1
+     },
+     "quantity": {
+      "value": 7.0,
+      "confidence": 0.95,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 2.92,
+      "confidence": 0.95,
+      "page": 1
+     },
+     "line_total": {
+      "value": 20.44,
+      "confidence": 0.95,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "On-site training session",
+      "confidence": 0.96,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.95,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 829.19,
+      "confidence": 0.95,
+      "page": 1
+     },
+     "line_total": {
+      "value": 829.19,
+      "confidence": 0.95,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Marketing campaign management",
+      "confidence": 0.96,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.95,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 1193.8,
+      "confidence": 0.95,
+      "page": 1
+     },
+     "line_total": {
+      "value": 1193.8,
+      "confidence": 0.95,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Printer toner cartridge, black",
+      "confidence": 0.96,
+      "page": 1
+     },
+     "quantity": {
+      "value": 7.0,
+      "confidence": 0.95,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 42.09,
+      "confidence": 0.95,
+      "page": 1
+     },
+     "line_total": {
+      "value": 294.63,
+      "confidence": 0.95,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Replacement HVAC filter",
+      "confidence": 0.96,
+      "page": 1
+     },
+     "quantity": {
+      "value": 12.0,
+      "confidence": 0.95,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 13.45,
+      "confidence": 0.95,
+      "page": 1
+     },
+     "line_total": {
+      "value": 161.4,
+      "confidence": 0.95,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Print run - business cards (500ct)",
+      "confidence": 0.96,
+      "page": 1
+     },
+     "quantity": {
+      "value": 11.0,
+      "confidence": 0.95,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 42.43,
+      "confidence": 0.95,
+      "page": 1
+     },
+     "line_total": {
+      "value": 466.73,
+      "confidence": 0.95,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 2966.19,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "tax": {
+    "value": 593.24,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "total_due": {
+    "value": 3559.43,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "currency": {
+    "value": "EUR",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "77 Rue de Rivoli, 75004 Paris, France"
+    },
+    {
+     "label": "Bill to",
+     "value": "Solaris Energy Partners, 18 Innovation Blvd, San Diego, CA 92101"
+    },
+    {
+     "label": "Amount paid",
+     "value": "0.00"
+    }
+   ]
+  },
+  "start_unstructured": false
+ },
+ {
+  "id": "invoice_008_scan",
+  "source_filename": "invoice_008_scan.jpg",
+  "doc_type": "invoice",
+  "classification_confidence": 0.99,
+  "document_kind": "invoice",
+  "status": "accepted",
+  "validation_issues": [],
+  "created_at": "2026-11-09T09:08:00",
+  "resolved_at": "2026-11-09T09:08:00",
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_008_scan/page_001.jpg"
+  ],
+  "vendor_name": "Copperfield Print & Design",
+  "invoice_number": "INV-2024059",
+  "invoice_date": "2026-05-27",
+  "due_date": "2026-06-11",
+  "subtotal": 160.12,
+  "tax": 20.82,
+  "total_due": 180.94,
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Printer toner cartridge, black",
+    "quantity": 4.0,
+    "unit_price": 40.03,
+    "line_total": 160.12
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "33 King St W, Toronto, ON M5H 1A1, Canada"
+   },
+   {
+    "label": "Bill to",
+    "value": "Nimbus Software Co., 500 2nd Ave, Fl 3, Seattle, WA 98104"
+   },
+   {
+    "label": "Note",
+    "value": "Thank you for your business."
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Copperfield Print & Design",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024059",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-05-27",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": "2026-06-11",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "Printer toner cartridge, black",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 4.0,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 40.03,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "line_total": {
+      "value": 160.12,
+      "confidence": 0.96,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 160.12,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "tax": {
+    "value": 20.82,
+    "confidence": 0.96,
+    "page": 1
+   },
+   "total_due": {
+    "value": 180.94,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "currency": {
+    "value": "USD",
+    "confidence": 0.94,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "33 King St W, Toronto, ON M5H 1A1, Canada"
+    },
+    {
+     "label": "Bill to",
+     "value": "Nimbus Software Co., 500 2nd Ave, Fl 3, Seattle, WA 98104"
+    },
+    {
+     "label": "Note",
+     "value": "Thank you for your business."
+    }
+   ]
+  },
+  "start_unstructured": false
+ },
+ {
+  "id": "invoice_009",
+  "source_filename": "invoice_009.pdf",
+  "doc_type": "invoice",
+  "classification_confidence": 0.98,
+  "document_kind": "invoice",
+  "status": "pending_review",
+  "validation_issues": [
+   {
+    "rule": "due_date_not_after_invoice_date",
+    "field": "due_date",
+    "message": "due_date 2026-09-07 is not after invoice_date 2026-09-15",
+    "severity": "error"
+   }
+  ],
+  "created_at": "2026-11-10T09:09:00",
+  "resolved_at": null,
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_009/page_001.jpg"
+  ],
+  "vendor_name": "Brightline Consulting Group",
+  "invoice_number": "INV-2024069",
+  "invoice_date": "2026-09-15",
+  "due_date": "2026-09-07",
+  "subtotal": 503.21,
+  "tax": 0.0,
+  "total_due": 503.21,
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Custom bracket, stainless steel",
+    "quantity": 8.0,
+    "unit_price": 12.29,
+    "line_total": 98.32
+   },
+   {
+    "description": "Printer toner cartridge, black",
+    "quantity": 9.0,
+    "unit_price": 39.17,
+    "line_total": 352.53
+   },
+   {
+    "description": "Widget assembly, model A-12",
+    "quantity": 11.0,
+    "unit_price": 4.76,
+    "line_total": 52.36
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "220 Market St, Suite 900, San Francisco, CA 94105"
+   },
+   {
+    "label": "Bill to",
+    "value": "Ridgeline Manufacturing, 55 Industrial Way, Denver, CO 80216"
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Brightline Consulting Group",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024069",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-09-15",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": "2026-09-07",
+    "confidence": 0.93,
+    "page": 1
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "Custom bracket, stainless steel",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 8.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 12.29,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 98.32,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Printer toner cartridge, black",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 9.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 39.17,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 352.53,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Widget assembly, model A-12",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 11.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 4.76,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 52.36,
+      "confidence": 0.97,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 503.21,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "tax": {
+    "value": 0.0,
+    "confidence": 0.96,
+    "page": 1
+   },
+   "total_due": {
+    "value": 503.21,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "currency": {
+    "value": "USD",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "220 Market St, Suite 900, San Francisco, CA 94105"
+    },
+    {
+     "label": "Bill to",
+     "value": "Ridgeline Manufacturing, 55 Industrial Way, Denver, CO 80216"
+    }
+   ]
+  },
+  "start_unstructured": false
+ },
+ {
+  "id": "invoice_010",
+  "source_filename": "invoice_010.pdf",
+  "doc_type": "invoice",
+  "classification_confidence": 0.99,
+  "document_kind": "invoice",
+  "status": "accepted",
+  "validation_issues": [],
+  "created_at": "2026-11-11T09:10:00",
+  "resolved_at": "2026-11-11T09:10:00",
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_010/page_001.jpg"
+  ],
+  "vendor_name": "Brightline Consulting Group",
+  "invoice_number": "INV-2024073",
+  "invoice_date": "2026-09-03",
+  "due_date": "2026-09-18",
+  "subtotal": 1352.51,
+  "tax": 0.0,
+  "total_due": 1352.51,
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Warehouse pallet storage",
+    "quantity": 8.0,
+    "unit_price": 20.83,
+    "line_total": 166.64
+   },
+   {
+    "description": "Marketing campaign management",
+    "quantity": 1.0,
+    "unit_price": 1185.87,
+    "line_total": 1185.87
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "220 Market St, Suite 900, San Francisco, CA 94105"
+   },
+   {
+    "label": "Bill to",
+    "value": "Solaris Energy Partners, 18 Innovation Blvd, San Diego, CA 92101"
+   },
+   {
+    "label": "Amount paid",
+    "value": "0.00"
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Brightline Consulting Group",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024073",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-09-03",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": "2026-09-18",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "Warehouse pallet storage",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 8.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 20.83,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 166.64,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Marketing campaign management",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 1185.87,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 1185.87,
+      "confidence": 0.97,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 1352.51,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "tax": {
+    "value": 0.0,
+    "confidence": 0.96,
+    "page": 1
+   },
+   "total_due": {
+    "value": 1352.51,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "currency": {
+    "value": "USD",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "220 Market St, Suite 900, San Francisco, CA 94105"
+    },
+    {
+     "label": "Bill to",
+     "value": "Solaris Energy Partners, 18 Innovation Blvd, San Diego, CA 92101"
+    },
+    {
+     "label": "Amount paid",
+     "value": "0.00"
+    }
+   ]
+  },
+  "start_unstructured": false
+ },
+ {
+  "id": "invoice_011",
+  "source_filename": "invoice_011.pdf",
+  "doc_type": "invoice",
+  "classification_confidence": 0.98,
+  "document_kind": "invoice",
+  "status": "accepted",
+  "validation_issues": [
+   {
+    "rule": "value_filled_in",
+    "field": "tax",
+    "message": "tax isn't on the document; set to 41.95 (total due minus subtotal)",
+    "severity": "info"
+   }
+  ],
+  "created_at": "2026-11-12T09:11:00",
+  "resolved_at": "2026-11-12T09:11:00",
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_011/page_001.jpg"
+  ],
+  "vendor_name": "Northwind Traders Ltd.",
+  "invoice_number": "INV-2024080",
+  "invoice_date": "2026-05-25",
+  "due_date": "2026-06-24",
+  "subtotal": 209.75,
+  "tax": 41.95,
+  "total_due": 251.7,
+  "currency": "GBP",
+  "line_items": [
+   {
+    "description": "Print run - business cards (500ct)",
+    "quantity": 5.0,
+    "unit_price": 41.95,
+    "line_total": 209.75
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "12 Elm Grove, Manchester, M1 4BT, UK"
+   },
+   {
+    "label": "Bill to",
+    "value": "Nimbus Software Co., 500 2nd Ave, Fl 3, Seattle, WA 98104"
+   },
+   {
+    "label": "Amount paid",
+    "value": "0.00"
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Northwind Traders Ltd.",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024080",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-05-25",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": "2026-06-24",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "Print run - business cards (500ct)",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 5.0,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 41.95,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "line_total": {
+      "value": 209.75,
+      "confidence": 0.96,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 209.75,
+    "confidence": 0.96,
+    "page": 1
+   },
+   "tax": {
+    "value": null,
+    "confidence": 0.2,
+    "page": 1
+   },
+   "total_due": {
+    "value": 251.7,
+    "confidence": 0.94,
+    "page": 1
+   },
+   "currency": {
+    "value": "GBP",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "12 Elm Grove, Manchester, M1 4BT, UK"
+    },
+    {
+     "label": "Bill to",
+     "value": "Nimbus Software Co., 500 2nd Ave, Fl 3, Seattle, WA 98104"
+    },
+    {
+     "label": "Amount paid",
+     "value": "0.00"
+    }
+   ]
+  },
+  "start_unstructured": true
+ },
+ {
+  "id": "invoice_012",
+  "source_filename": "invoice_012.pdf",
+  "doc_type": "invoice",
+  "classification_confidence": 0.99,
+  "document_kind": "invoice",
+  "status": "accepted",
+  "validation_issues": [],
+  "created_at": "2026-11-13T09:12:00",
+  "resolved_at": "2026-11-13T09:12:00",
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_012/page_001.jpg"
+  ],
+  "vendor_name": "Granite Office Supply Co.",
+  "invoice_number": "INV-2024089",
+  "invoice_date": "2026-05-03",
+  "due_date": "2026-05-18",
+  "subtotal": 2007.0,
+  "tax": 125.44,
+  "total_due": 2132.44,
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Standing desk, adjustable",
+    "quantity": 4.0,
+    "unit_price": 378.46,
+    "line_total": 1513.84
+   },
+   {
+    "description": "Cloud hosting - monthly",
+    "quantity": 1.0,
+    "unit_price": 493.16,
+    "line_total": 493.16
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "1500 Industrial Pkwy, Austin, TX 78745"
+   },
+   {
+    "label": "Bill to",
+    "value": "Harlow & Finch LLC, 200 Corporate Dr, Columbus, OH 43215"
+   },
+   {
+    "label": "Note",
+    "value": "Thank you for your business."
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Granite Office Supply Co.",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024089",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-05-03",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": "2026-05-18",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "Standing desk, adjustable",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 4.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 378.46,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 1513.84,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Cloud hosting - monthly",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 493.16,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "line_total": {
+      "value": 493.16,
+      "confidence": 0.96,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 2007.0,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "tax": {
+    "value": 125.44,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "total_due": {
+    "value": 2132.44,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "currency": {
+    "value": "USD",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "1500 Industrial Pkwy, Austin, TX 78745"
+    },
+    {
+     "label": "Bill to",
+     "value": "Harlow & Finch LLC, 200 Corporate Dr, Columbus, OH 43215"
+    },
+    {
+     "label": "Note",
+     "value": "Thank you for your business."
+    }
+   ]
+  },
+  "start_unstructured": false
+ },
+ {
+  "id": "invoice_013",
+  "source_filename": "invoice_013.pdf",
+  "doc_type": "invoice",
+  "classification_confidence": 0.99,
+  "document_kind": "invoice",
+  "status": "accepted",
+  "validation_issues": [],
+  "created_at": "2026-11-14T09:13:00",
+  "resolved_at": "2026-11-14T09:13:00",
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_013/page_001.jpg"
+  ],
+  "vendor_name": "Pixel Forge Studio",
+  "invoice_number": "INV-2024097",
+  "invoice_date": "2026-05-11",
+  "due_date": "2026-05-26",
+  "subtotal": 3250.2,
+  "tax": 650.04,
+  "total_due": 3900.24,
+  "currency": "EUR",
+  "line_items": [
+   {
+    "description": "Consulting services - project manager",
+    "quantity": 9.0,
+    "unit_price": 137.78,
+    "line_total": 1240.02
+   },
+   {
+    "description": "On-site training session",
+    "quantity": 1.0,
+    "unit_price": 915.16,
+    "line_total": 915.16
+   },
+   {
+    "description": "Marketing campaign management",
+    "quantity": 1.0,
+    "unit_price": 1095.02,
+    "line_total": 1095.02
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "77 Rue de Rivoli, 75004 Paris, France"
+   },
+   {
+    "label": "Bill to",
+    "value": "Fairmont Hospitality Group, 77 Lakeshore Dr, Chicago, IL 60601"
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Pixel Forge Studio",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024097",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-05-11",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": "2026-05-26",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "Consulting services - project manager",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 9.0,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 137.78,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "line_total": {
+      "value": 1240.02,
+      "confidence": 0.96,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "On-site training session",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 915.16,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "line_total": {
+      "value": 915.16,
+      "confidence": 0.96,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Marketing campaign management",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 1095.02,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "line_total": {
+      "value": 1095.02,
+      "confidence": 0.96,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 3250.2,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "tax": {
+    "value": 650.04,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "total_due": {
+    "value": 3900.24,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "currency": {
+    "value": "EUR",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "77 Rue de Rivoli, 75004 Paris, France"
+    },
+    {
+     "label": "Bill to",
+     "value": "Fairmont Hospitality Group, 77 Lakeshore Dr, Chicago, IL 60601"
+    }
+   ]
+  },
+  "start_unstructured": false
+ },
+ {
+  "id": "invoice_014",
+  "source_filename": "invoice_014.pdf",
+  "doc_type": "invoice",
+  "classification_confidence": 0.99,
+  "document_kind": "invoice",
+  "status": "accepted",
+  "validation_issues": [
+   {
+    "rule": "optional_field_missing",
+    "field": "due_date",
+    "message": "due_date isn't on the document; left empty",
+    "severity": "info"
+   }
+  ],
+  "created_at": "2026-11-15T09:14:00",
+  "resolved_at": "2026-11-15T09:14:00",
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_014/page_001.jpg"
+  ],
+  "vendor_name": "Cobalt Logistics & Freight",
+  "invoice_number": "INV-2024102",
+  "invoice_date": "2026-04-26",
+  "due_date": null,
+  "subtotal": 940.88,
+  "tax": 82.33,
+  "total_due": 1023.21,
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Widget assembly, model A-12",
+    "quantity": 11.0,
+    "unit_price": 4.63,
+    "line_total": 50.93
+   },
+   {
+    "description": "On-site training session",
+    "quantity": 1.0,
+    "unit_price": 889.95,
+    "line_total": 889.95
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "900 Harbor Blvd, Long Beach, CA 90802"
+   },
+   {
+    "label": "Bill to",
+    "value": "Fairmont Hospitality Group, 77 Lakeshore Dr, Chicago, IL 60601"
+   },
+   {
+    "label": "Amount paid",
+    "value": "0.00"
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Cobalt Logistics & Freight",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024102",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-04-26",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": null,
+    "confidence": 0.1,
+    "page": null
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "Widget assembly, model A-12",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 11.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 4.63,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 50.93,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "On-site training session",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 889.95,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 889.95,
+      "confidence": 0.97,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 940.88,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "tax": {
+    "value": 82.33,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "total_due": {
+    "value": 1023.21,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "currency": {
+    "value": "USD",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "900 Harbor Blvd, Long Beach, CA 90802"
+    },
+    {
+     "label": "Bill to",
+     "value": "Fairmont Hospitality Group, 77 Lakeshore Dr, Chicago, IL 60601"
+    },
+    {
+     "label": "Amount paid",
+     "value": "0.00"
+    }
+   ]
+  },
+  "start_unstructured": false
+ },
+ {
+  "id": "invoice_015",
+  "source_filename": "invoice_015.pdf",
+  "doc_type": "invoice",
+  "classification_confidence": 0.99,
+  "document_kind": "invoice",
+  "status": "pending_review",
+  "validation_issues": [
+   {
+    "rule": "due_date_not_after_invoice_date",
+    "field": "due_date",
+    "message": "due_date 2026-02-23 is not after invoice_date 2026-03-10",
+    "severity": "error"
+   }
+  ],
+  "created_at": "2026-11-16T09:15:00",
+  "resolved_at": null,
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_015/page_001.jpg"
+  ],
+  "vendor_name": "Granite Office Supply Co.",
+  "invoice_number": "INV-2024105",
+  "invoice_date": "2026-03-10",
+  "due_date": "2026-02-23",
+  "subtotal": 7550.58,
+  "tax": 471.91,
+  "total_due": 8022.49,
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Widget assembly, model A-12",
+    "quantity": 4.0,
+    "unit_price": 4.45,
+    "line_total": 17.8
+   },
+   {
+    "description": "Warehouse pallet storage",
+    "quantity": 6.0,
+    "unit_price": 20.96,
+    "line_total": 125.76
+   },
+   {
+    "description": "IT support retainer",
+    "quantity": 1.0,
+    "unit_price": 789.66,
+    "line_total": 789.66
+   },
+   {
+    "description": "Software license - annual seat",
+    "quantity": 22.0,
+    "unit_price": 207.36,
+    "line_total": 4561.92
+   },
+   {
+    "description": "Network switch, 24-port",
+    "quantity": 8.0,
+    "unit_price": 256.93,
+    "line_total": 2055.44
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "1500 Industrial Pkwy, Austin, TX 78745"
+   },
+   {
+    "label": "Bill to",
+    "value": "BlueGate Retail Inc., 901 Commerce Sq, Charlotte, NC 28202"
+   },
+   {
+    "label": "Note",
+    "value": "Thank you for your business."
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Granite Office Supply Co.",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024105",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-03-10",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": "2026-02-23",
+    "confidence": 0.93,
+    "page": 1
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "Widget assembly, model A-12",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 4.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 4.45,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 17.8,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Warehouse pallet storage",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 6.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 20.96,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 125.76,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "IT support retainer",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 789.66,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 789.66,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Software license - annual seat",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 22.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 207.36,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 4561.92,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Network switch, 24-port",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 8.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 256.93,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 2055.44,
+      "confidence": 0.97,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 7550.58,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "tax": {
+    "value": 471.91,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "total_due": {
+    "value": 8022.49,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "currency": {
+    "value": "USD",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "1500 Industrial Pkwy, Austin, TX 78745"
+    },
+    {
+     "label": "Bill to",
+     "value": "BlueGate Retail Inc., 901 Commerce Sq, Charlotte, NC 28202"
+    },
+    {
+     "label": "Note",
+     "value": "Thank you for your business."
+    }
+   ]
+  },
+  "start_unstructured": false
+ },
+ {
+  "id": "invoice_016",
+  "source_filename": "invoice_016.pdf",
+  "doc_type": "invoice",
+  "classification_confidence": 0.99,
+  "document_kind": "invoice",
+  "status": "pending_review",
+  "validation_issues": [
+   {
+    "rule": "totals_mismatch",
+    "field": "total_due",
+    "message": "subtotal + tax = 6070.15 but total_due is 6031.98",
+    "severity": "error"
+   }
+  ],
+  "created_at": "2026-11-17T09:16:00",
+  "resolved_at": null,
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_016/page_001.jpg"
+  ],
+  "vendor_name": "Brightline Consulting Group",
+  "invoice_number": "INV-2024112",
+  "invoice_date": "2026-04-04",
+  "due_date": "2026-05-19",
+  "subtotal": 6070.15,
+  "tax": 0.0,
+  "total_due": 6031.98,
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Safety goggles, bulk pack",
+    "quantity": 3.0,
+    "unit_price": 3.43,
+    "line_total": 10.29
+   },
+   {
+    "description": "Widget assembly, model B-7",
+    "quantity": 2.0,
+    "unit_price": 7.38,
+    "line_total": 14.76
+   },
+   {
+    "description": "Widget assembly, model A-12",
+    "quantity": 6.0,
+    "unit_price": 4.09,
+    "line_total": 24.54
+   },
+   {
+    "description": "Standing desk, adjustable",
+    "quantity": 8.0,
+    "unit_price": 368.36,
+    "line_total": 2946.88
+   },
+   {
+    "description": "Network switch, 24-port",
+    "quantity": 12.0,
+    "unit_price": 256.14,
+    "line_total": 3073.68
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "220 Market St, Suite 900, San Francisco, CA 94105"
+   },
+   {
+    "label": "Bill to",
+    "value": "Nimbus Software Co., 500 2nd Ave, Fl 3, Seattle, WA 98104"
+   },
+   {
+    "label": "Note",
+    "value": "Thank you for your business."
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Brightline Consulting Group",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024112",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-04-04",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": "2026-05-19",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "Safety goggles, bulk pack",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 3.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 3.43,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 10.29,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Widget assembly, model B-7",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 2.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 7.38,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 14.76,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Widget assembly, model A-12",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 6.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 4.09,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 24.54,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Standing desk, adjustable",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 8.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 368.36,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 2946.88,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Network switch, 24-port",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 12.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 256.14,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 3073.68,
+      "confidence": 0.97,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 6070.15,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "tax": {
+    "value": 0.0,
+    "confidence": 0.96,
+    "page": 1
+   },
+   "total_due": {
+    "value": 6031.98,
+    "confidence": 0.95,
+    "page": 1
+   },
+   "currency": {
+    "value": "USD",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "220 Market St, Suite 900, San Francisco, CA 94105"
+    },
+    {
+     "label": "Bill to",
+     "value": "Nimbus Software Co., 500 2nd Ave, Fl 3, Seattle, WA 98104"
+    },
+    {
+     "label": "Note",
+     "value": "Thank you for your business."
+    }
+   ]
+  },
+  "start_unstructured": false
+ },
+ {
+  "id": "invoice_017_scan",
+  "source_filename": "invoice_017_scan.jpg",
+  "doc_type": "invoice",
+  "classification_confidence": 0.99,
+  "document_kind": "invoice",
+  "status": "accepted",
+  "validation_issues": [],
+  "created_at": "2026-11-18T09:17:00",
+  "resolved_at": "2026-11-18T09:17:00",
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_017_scan/page_001.jpg"
+  ],
+  "vendor_name": "Pixel Forge Studio",
+  "invoice_number": "INV-2024124",
+  "invoice_date": "2026-04-17",
+  "due_date": "2026-05-02",
+  "subtotal": 583.0,
+  "tax": 116.6,
+  "total_due": 699.6,
+  "currency": "EUR",
+  "line_items": [
+   {
+    "description": "Network switch, 24-port",
+    "quantity": 2.0,
+    "unit_price": 281.78,
+    "line_total": 563.56
+   },
+   {
+    "description": "Widget assembly, model B-7",
+    "quantity": 3.0,
+    "unit_price": 6.48,
+    "line_total": 19.44
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "77 Rue de Rivoli, 75004 Paris, France"
+   },
+   {
+    "label": "Bill to",
+    "value": "Fairmont Hospitality Group, 77 Lakeshore Dr, Chicago, IL 60601"
+   },
+   {
+    "label": "Amount paid",
+    "value": "0.00"
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Pixel Forge Studio",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024124",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-04-17",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": "2026-05-02",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "Network switch, 24-port",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 2.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 281.78,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 563.56,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Widget assembly, model B-7",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 3.0,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 6.48,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "line_total": {
+      "value": 19.44,
+      "confidence": 0.96,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 583.0,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "tax": {
+    "value": 116.6,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "total_due": {
+    "value": 699.6,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "currency": {
+    "value": "EUR",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "77 Rue de Rivoli, 75004 Paris, France"
+    },
+    {
+     "label": "Bill to",
+     "value": "Fairmont Hospitality Group, 77 Lakeshore Dr, Chicago, IL 60601"
+    },
+    {
+     "label": "Amount paid",
+     "value": "0.00"
+    }
+   ]
+  },
+  "start_unstructured": false
+ },
+ {
+  "id": "invoice_018",
+  "source_filename": "invoice_018.pdf",
+  "doc_type": "invoice",
+  "classification_confidence": 0.99,
+  "document_kind": "invoice",
+  "status": "pending_review",
+  "validation_issues": [
+   {
+    "rule": "totals_mismatch",
+    "field": "total_due",
+    "message": "subtotal + tax = 3485.95 but total_due is 3497.27",
+    "severity": "error"
+   }
+  ],
+  "created_at": "2026-11-19T09:18:00",
+  "resolved_at": null,
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_018/page_001.jpg"
+  ],
+  "vendor_name": "Pixel Forge Studio",
+  "invoice_number": "INV-2024131",
+  "invoice_date": "2026-09-05",
+  "due_date": "2026-09-20",
+  "subtotal": 2904.96,
+  "tax": 580.99,
+  "total_due": 3497.27,
+  "currency": "EUR",
+  "line_items": [
+   {
+    "description": "Network switch, 24-port",
+    "quantity": 8.0,
+    "unit_price": 253.14,
+    "line_total": 2025.12
+   },
+   {
+    "description": "IT support retainer",
+    "quantity": 1.0,
+    "unit_price": 879.84,
+    "line_total": 879.84
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "77 Rue de Rivoli, 75004 Paris, France"
+   },
+   {
+    "label": "Bill to",
+    "value": "Fairmont Hospitality Group, 77 Lakeshore Dr, Chicago, IL 60601"
+   },
+   {
+    "label": "Note",
+    "value": "Thank you for your business."
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Pixel Forge Studio",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024131",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-09-05",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "due_date": {
+    "value": "2026-09-20",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "Network switch, 24-port",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 8.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 253.14,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 2025.12,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "IT support retainer",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 879.84,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 879.84,
+      "confidence": 0.97,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 2904.96,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "tax": {
+    "value": 580.99,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "total_due": {
+    "value": 3497.27,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "currency": {
+    "value": "EUR",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "77 Rue de Rivoli, 75004 Paris, France"
+    },
+    {
+     "label": "Bill to",
+     "value": "Fairmont Hospitality Group, 77 Lakeshore Dr, Chicago, IL 60601"
+    },
+    {
+     "label": "Note",
+     "value": "Thank you for your business."
+    }
+   ]
+  },
+  "start_unstructured": false
+ },
+ {
+  "id": "invoice_019",
+  "source_filename": "invoice_019.pdf",
+  "doc_type": "invoice",
+  "classification_confidence": 0.99,
+  "document_kind": "invoice",
+  "status": "accepted",
+  "validation_issues": [],
+  "created_at": "2026-11-20T09:19:00",
+  "resolved_at": "2026-11-20T09:19:00",
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_019/page_001.jpg"
+  ],
+  "vendor_name": "Pixel Forge Studio",
+  "invoice_number": "INV-2024134",
+  "invoice_date": "2026-08-30",
+  "due_date": "2026-10-14",
+  "subtotal": 4316.42,
+  "tax": 863.28,
+  "total_due": 5179.7,
+  "currency": "EUR",
+  "line_items": [
+   {
+    "description": "Freight & handling",
+    "quantity": 1.0,
+    "unit_price": 94.61,
+    "line_total": 94.61
+   },
+   {
+    "description": "Network switch, 24-port",
+    "quantity": 9.0,
+    "unit_price": 279.64,
+    "line_total": 2516.76
+   },
+   {
+    "description": "Office chair, ergonomic",
+    "quantity": 9.0,
+    "unit_price": 189.45,
+    "line_total": 1705.05
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "77 Rue de Rivoli, 75004 Paris, France"
+   },
+   {
+    "label": "Bill to",
+    "value": "Harlow & Finch LLC, 200 Corporate Dr, Columbus, OH 43215"
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Pixel Forge Studio",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024134",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-08-30",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": "2026-10-14",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "Freight & handling",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 94.61,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "line_total": {
+      "value": 94.61,
+      "confidence": 0.96,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Network switch, 24-port",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 9.0,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 279.64,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "line_total": {
+      "value": 2516.76,
+      "confidence": 0.96,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Office chair, ergonomic",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 9.0,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 189.45,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "line_total": {
+      "value": 1705.05,
+      "confidence": 0.96,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 4316.42,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "tax": {
+    "value": 863.28,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "total_due": {
+    "value": 5179.7,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "currency": {
+    "value": "EUR",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "77 Rue de Rivoli, 75004 Paris, France"
+    },
+    {
+     "label": "Bill to",
+     "value": "Harlow & Finch LLC, 200 Corporate Dr, Columbus, OH 43215"
+    }
+   ]
+  },
+  "start_unstructured": false
+ },
+ {
+  "id": "invoice_020",
+  "source_filename": "invoice_020.pdf",
+  "doc_type": "invoice",
+  "classification_confidence": 0.99,
+  "document_kind": "invoice",
+  "status": "accepted",
+  "validation_issues": [],
+  "created_at": "2026-11-21T09:20:00",
+  "resolved_at": "2026-11-21T09:20:00",
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_020/page_001.jpg"
+  ],
+  "vendor_name": "Solstice Marketing Partners",
+  "invoice_number": "INV-2024146",
+  "invoice_date": "2026-06-20",
+  "due_date": "2026-08-04",
+  "subtotal": 1170.62,
+  "tax": 0.0,
+  "total_due": 1170.62,
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Consulting services - project manager",
+    "quantity": 3.0,
+    "unit_price": 113.65,
+    "line_total": 340.95
+   },
+   {
+    "description": "Graphic design - logo package",
+    "quantity": 1.0,
+    "unit_price": 637.15,
+    "line_total": 637.15
+   },
+   {
+    "description": "Replacement HVAC filter",
+    "quantity": 1.0,
+    "unit_price": 16.19,
+    "line_total": 16.19
+   },
+   {
+    "description": "Freight & handling",
+    "quantity": 1.0,
+    "unit_price": 84.21,
+    "line_total": 84.21
+   },
+   {
+    "description": "Warehouse pallet storage",
+    "quantity": 4.0,
+    "unit_price": 23.03,
+    "line_total": 92.12
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "410 Peachtree St NE, Atlanta, GA 30308"
+   },
+   {
+    "label": "Bill to",
+    "value": "Ridgeline Manufacturing, 55 Industrial Way, Denver, CO 80216"
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Solstice Marketing Partners",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024146",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-06-20",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": "2026-08-04",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "Consulting services - project manager",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 3.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 113.65,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 340.95,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Graphic design - logo package",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 637.15,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 637.15,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Replacement HVAC filter",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 16.19,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 16.19,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Freight & handling",
+      "confidence": 0.96,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 84.21,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "line_total": {
+      "value": 84.21,
+      "confidence": 0.96,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Warehouse pallet storage",
+      "confidence": 0.96,
+      "page": 1
+     },
+     "quantity": {
+      "value": 4.0,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 23.03,
+      "confidence": 0.96,
+      "page": 1
+     },
+     "line_total": {
+      "value": 92.12,
+      "confidence": 0.96,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 1170.62,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "tax": {
+    "value": 0.0,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "total_due": {
+    "value": 1170.62,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "currency": {
+    "value": "USD",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "410 Peachtree St NE, Atlanta, GA 30308"
+    },
+    {
+     "label": "Bill to",
+     "value": "Ridgeline Manufacturing, 55 Industrial Way, Denver, CO 80216"
+    }
+   ]
+  },
+  "start_unstructured": false
+ },
+ {
+  "id": "invoice_021",
+  "source_filename": "invoice_021.pdf",
+  "doc_type": "invoice",
+  "classification_confidence": 0.99,
+  "document_kind": "invoice",
+  "status": "accepted",
+  "validation_issues": [
+   {
+    "rule": "optional_field_missing",
+    "field": "due_date",
+    "message": "due_date isn't on the document; left empty",
+    "severity": "info"
+   }
+  ],
+  "created_at": "2026-11-22T09:21:00",
+  "resolved_at": "2026-11-22T09:21:00",
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_021/page_001.jpg"
+  ],
+  "vendor_name": "Brightline Consulting Group",
+  "invoice_number": "INV-2024153",
+  "invoice_date": "2026-06-05",
+  "due_date": null,
+  "subtotal": 4149.14,
+  "tax": 0.0,
+  "total_due": 4149.14,
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "On-site training session",
+    "quantity": 1.0,
+    "unit_price": 1003.29,
+    "line_total": 1003.29
+   },
+   {
+    "description": "Freight & handling",
+    "quantity": 1.0,
+    "unit_price": 95.97,
+    "line_total": 95.97
+   },
+   {
+    "description": "Printer toner cartridge, black",
+    "quantity": 7.0,
+    "unit_price": 38.48,
+    "line_total": 269.36
+   },
+   {
+    "description": "Office chair, ergonomic",
+    "quantity": 12.0,
+    "unit_price": 231.71,
+    "line_total": 2780.52
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "220 Market St, Suite 900, San Francisco, CA 94105"
+   },
+   {
+    "label": "Bill to",
+    "value": "Solaris Energy Partners, 18 Innovation Blvd, San Diego, CA 92101"
+   },
+   {
+    "label": "Note",
+    "value": "Thank you for your business."
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Brightline Consulting Group",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024153",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-06-05",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": null,
+    "confidence": 0.05,
+    "page": null
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "On-site training session",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 1003.29,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 1003.29,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Freight & handling",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 95.97,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 95.97,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Printer toner cartridge, black",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 7.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 38.48,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 269.36,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Office chair, ergonomic",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 12.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 231.71,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 2780.52,
+      "confidence": 0.97,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 4149.14,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "tax": {
+    "value": 0.0,
+    "confidence": 0.96,
+    "page": 1
+   },
+   "total_due": {
+    "value": 4149.14,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "currency": {
+    "value": "USD",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "220 Market St, Suite 900, San Francisco, CA 94105"
+    },
+    {
+     "label": "Bill to",
+     "value": "Solaris Energy Partners, 18 Innovation Blvd, San Diego, CA 92101"
+    },
+    {
+     "label": "Note",
+     "value": "Thank you for your business."
+    }
+   ]
+  },
+  "start_unstructured": false
+ },
+ {
+  "id": "invoice_022",
+  "source_filename": "invoice_022.pdf",
+  "doc_type": "invoice",
+  "classification_confidence": 0.99,
+  "document_kind": "invoice",
+  "status": "pending_review",
+  "validation_issues": [
+   {
+    "rule": "line_items_sum_mismatch",
+    "field": "subtotal",
+    "message": "line items sum to 551.11 but subtotal is 580.88",
+    "severity": "error"
+   }
+  ],
+  "created_at": "2026-11-23T09:22:00",
+  "resolved_at": null,
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_022/page_001.jpg"
+  ],
+  "vendor_name": "Cobalt Logistics & Freight",
+  "invoice_number": "INV-2024154",
+  "invoice_date": "2026-07-22",
+  "due_date": "2026-08-06",
+  "subtotal": 580.88,
+  "tax": 48.22,
+  "total_due": 629.1,
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Office chair, ergonomic",
+    "quantity": 1.0,
+    "unit_price": 228.67,
+    "line_total": 228.67
+   },
+   {
+    "description": "Widget assembly, model B-7",
+    "quantity": 4.0,
+    "unit_price": 6.37,
+    "line_total": 25.48
+   },
+   {
+    "description": "Print run - business cards (500ct)",
+    "quantity": 8.0,
+    "unit_price": 37.12,
+    "line_total": 296.96
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "900 Harbor Blvd, Long Beach, CA 90802"
+   },
+   {
+    "label": "Bill to",
+    "value": "BlueGate Retail Inc., 901 Commerce Sq, Charlotte, NC 28202"
+   },
+   {
+    "label": "Amount paid",
+    "value": "0.00"
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Cobalt Logistics & Freight",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024154",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-07-22",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": "2026-08-06",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "Office chair, ergonomic",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 1.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 228.67,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 228.67,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Widget assembly, model B-7",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 4.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 6.37,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 25.48,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Print run - business cards (500ct)",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 8.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 37.12,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 296.96,
+      "confidence": 0.97,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 580.88,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "tax": {
+    "value": 48.22,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "total_due": {
+    "value": 629.1,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "currency": {
+    "value": "USD",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "900 Harbor Blvd, Long Beach, CA 90802"
+    },
+    {
+     "label": "Bill to",
+     "value": "BlueGate Retail Inc., 901 Commerce Sq, Charlotte, NC 28202"
+    },
+    {
+     "label": "Amount paid",
+     "value": "0.00"
+    }
+   ]
+  },
+  "start_unstructured": false
+ },
+ {
+  "id": "invoice_023",
+  "source_filename": "invoice_023.pdf",
+  "doc_type": "invoice",
+  "classification_confidence": 0.99,
+  "document_kind": "invoice",
+  "status": "accepted",
+  "validation_issues": [],
+  "created_at": "2026-11-24T09:23:00",
+  "resolved_at": "2026-11-24T09:23:00",
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_023/page_001.jpg"
+  ],
+  "vendor_name": "Granite Office Supply Co.",
+  "invoice_number": "INV-2024167",
+  "invoice_date": "2026-06-08",
+  "due_date": "2026-07-23",
+  "subtotal": 1655.4,
+  "tax": 103.46,
+  "total_due": 1758.86,
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Network switch, 24-port",
+    "quantity": 6.0,
+    "unit_price": 275.9,
+    "line_total": 1655.4
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "1500 Industrial Pkwy, Austin, TX 78745"
+   },
+   {
+    "label": "Bill to",
+    "value": "Nimbus Software Co., 500 2nd Ave, Fl 3, Seattle, WA 98104"
+   },
+   {
+    "label": "Amount paid",
+    "value": "0.00"
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Granite Office Supply Co.",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024167",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-06-08",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": "2026-07-23",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "Network switch, 24-port",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 6.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 275.9,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 1655.4,
+      "confidence": 0.97,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 1655.4,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "tax": {
+    "value": 103.46,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "total_due": {
+    "value": 1758.86,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "currency": {
+    "value": "USD",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "1500 Industrial Pkwy, Austin, TX 78745"
+    },
+    {
+     "label": "Bill to",
+     "value": "Nimbus Software Co., 500 2nd Ave, Fl 3, Seattle, WA 98104"
+    },
+    {
+     "label": "Amount paid",
+     "value": "0.00"
+    }
+   ]
+  },
+  "start_unstructured": false
+ },
+ {
+  "id": "invoice_024",
+  "source_filename": "invoice_024.pdf",
+  "doc_type": "invoice",
+  "classification_confidence": 0.99,
+  "document_kind": "invoice",
+  "status": "accepted",
+  "validation_issues": [],
+  "created_at": "2026-11-25T09:24:00",
+  "resolved_at": "2026-11-25T09:24:00",
+  "page_count": 1,
+  "page_urls": [
+   "demo/pages/invoice_024/page_001.jpg"
+  ],
+  "vendor_name": "Solstice Marketing Partners",
+  "invoice_number": "INV-2024171",
+  "invoice_date": "2026-05-11",
+  "due_date": "2026-05-26",
+  "subtotal": 9883.33,
+  "tax": 0.0,
+  "total_due": 9883.33,
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Software license - annual seat",
+    "quantity": 19.0,
+    "unit_price": 221.24,
+    "line_total": 4203.56
+   },
+   {
+    "description": "Consulting services - senior engineer",
+    "quantity": 5.0,
+    "unit_price": 136.26,
+    "line_total": 681.3
+   },
+   {
+    "description": "Widget assembly, model B-7",
+    "quantity": 10.0,
+    "unit_price": 6.72,
+    "line_total": 67.2
+   },
+   {
+    "description": "Network switch, 24-port",
+    "quantity": 12.0,
+    "unit_price": 284.35,
+    "line_total": 3412.2
+   },
+   {
+    "description": "Office chair, ergonomic",
+    "quantity": 7.0,
+    "unit_price": 217.01,
+    "line_total": 1519.07
+   }
+  ],
+  "additional_fields": [
+   {
+    "label": "Vendor address",
+    "value": "410 Peachtree St NE, Atlanta, GA 30308"
+   },
+   {
+    "label": "Bill to",
+    "value": "BlueGate Retail Inc., 901 Commerce Sq, Charlotte, NC 28202"
+   },
+   {
+    "label": "Amount paid",
+    "value": "0.00"
+   }
+  ],
+  "field_meta": {
+   "vendor_name": {
+    "value": "Solstice Marketing Partners",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_number": {
+    "value": "INV-2024171",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "invoice_date": {
+    "value": "2026-05-11",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "due_date": {
+    "value": "2026-05-26",
+    "confidence": 0.97,
+    "page": 1
+   },
+   "line_items": [
+    {
+     "description": {
+      "value": "Software license - annual seat",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 19.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 221.24,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 4203.56,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Consulting services - senior engineer",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 5.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 136.26,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 681.3,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Widget assembly, model B-7",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 10.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 6.72,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 67.2,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Network switch, 24-port",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 12.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 284.35,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 3412.2,
+      "confidence": 0.97,
+      "page": 1
+     }
+    },
+    {
+     "description": {
+      "value": "Office chair, ergonomic",
+      "confidence": 0.97,
+      "page": 1
+     },
+     "quantity": {
+      "value": 7.0,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "unit_price": {
+      "value": 217.01,
+      "confidence": 0.97,
+      "page": 1
+     },
+     "line_total": {
+      "value": 1519.07,
+      "confidence": 0.97,
+      "page": 1
+     }
+    }
+   ],
+   "subtotal": {
+    "value": 9883.33,
+    "confidence": 0.97,
+    "page": 1
+   },
+   "tax": {
+    "value": 0.0,
+    "confidence": 0.96,
+    "page": 1
+   },
+   "total_due": {
+    "value": 9883.33,
+    "confidence": 0.98,
+    "page": 1
+   },
+   "currency": {
+    "value": "USD",
+    "confidence": 0.98,
+    "page": 1
+   },
+   "additional_fields": [
+    {
+     "label": "Vendor address",
+     "value": "410 Peachtree St NE, Atlanta, GA 30308"
+    },
+    {
+     "label": "Bill to",
+     "value": "BlueGate Retail Inc., 901 Commerce Sq, Charlotte, NC 28202"
+    },
+    {
+     "label": "Amount paid",
+     "value": "0.00"
+    }
+   ]
+  },
+  "start_unstructured": false
+ }
+]

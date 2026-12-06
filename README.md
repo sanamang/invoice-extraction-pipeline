@@ -1,6 +1,6 @@
 # Invoice Extraction Pipeline
 
-**Live site: https://sanamang.github.io/invoice-extraction-pipeline/**
+**Live demo: https://sanamang.github.io/invoice-extraction-pipeline/** — the review UI running in your browser on sample invoices (no install). Project overview: [about page](https://sanamang.github.io/invoice-extraction-pipeline/about.html).
 
 An end-to-end unstructured-to-structured document extraction pipeline for
 billing documents of any shape: formal invoices, receipts, utility bills,
@@ -72,6 +72,22 @@ tests/
   test_api.py             # FastAPI TestClient + in-memory SQLite + mocked classify/extract
   test_export.py          # stage 7 export against in-memory SQLite
   test_evaluation.py      # stage 8 scoring with fake predictors built from ground truth
+```
+
+## Live demo (GitHub Pages)
+
+The Pages site serves the real React review UI with the backend swapped for a
+browser-only stand-in (`frontend/src/demoApi.js`). It shows the pipeline's
+actual output for the 25 sample invoices (cached Claude extractions replayed
+through the real validation rules), so you can review and approve documents,
+click Structure on new ones, and download CSV/JSON exports. Uploading your own
+files needs the full local setup below, since extraction calls the Claude API.
+
+To rebuild it after changing the frontend or sample data:
+
+```bash
+python scripts/build_demo_data.py   # frontend/public/demo/ from eval_runs + sample_data
+cd frontend && npm run build:demo   # writes the static site to docs/
 ```
 
 ## Setup

@@ -1,84 +1,20 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Invoice Extraction Pipeline</title>
-<meta name="description" content="Unstructured-to-structured document extraction: classify, extract, validate, review, export.">
-<style>
-  :root { --bg:#fafaf7; --fg:#1d1d1b; --muted:#5f5f5a; --accent:#2b5fd9; --card:#fff; --line:#e4e3dc; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#16161a; --fg:#ececea; --muted:#a0a09a; --accent:#7ea2ff; --card:#1f1f25; --line:#32323a; }
-  }
-  * { box-sizing:border-box; }
-  body { margin:0; font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif; background:var(--bg); color:var(--fg); }
-  main { max-width:960px; margin:0 auto; padding:0 20px 64px; }
-  header { padding:64px 0 32px; }
-  h1 { font-size:2.4rem; line-height:1.15; margin:0 0 12px; }
-  h2 { margin:48px 0 16px; font-size:1.5rem; }
-  p.lead { font-size:1.15rem; color:var(--muted); max-width:700px; }
-  a { color:var(--accent); }
-  .btn { display:inline-block; padding:10px 18px; border-radius:8px; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; margin:8px 8px 0 0; }
-  .btn.alt { background:transparent; color:var(--accent); border:1px solid var(--accent); }
-  .grid { display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; }
-  .card h3 { margin:0 0 6px; font-size:1.05rem; }
-  .card p { margin:0; color:var(--muted); font-size:.95rem; }
-  .step { color:var(--accent); font-weight:700; font-size:.8rem; letter-spacing:.05em; }
-  figure { margin:0; }
-  figure img { width:100%; border-radius:8px; border:1px solid var(--line); display:block; }
-  figcaption { font-size:.88rem; color:var(--muted); margin-top:8px; }
-  figcaption b { color:var(--fg); }
-  pre { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; overflow:auto; font-size:.9rem; }
-  footer { margin-top:56px; color:var(--muted); font-size:.9rem; }
-</style>
-</head>
-<body>
-<main>
-<header>
-  <h1>Invoice Extraction Pipeline</h1>
-  <p class="lead">An end-to-end unstructured-to-structured pipeline for billing documents of any shape: formal invoices, receipts, utility bills, emails, handwritten notes, phone photos and scans, in any layout or language.</p>
-  <a class="btn" href="https://github.com/sanamang/invoice-extraction-pipeline">View on GitHub</a>
-  <a class="btn alt" href="https://github.com/sanamang/invoice-extraction-pipeline#setup">Run it locally</a>
-</header>
-
-<h2>How it works</h2>
-<div class="grid">
-  <div class="card"><span class="step">1 · INGEST</span><h3>Normalize</h3><p>PDFs and images become per-page images.</p></div>
-  <div class="card"><span class="step">2 · CLASSIFY</span><h3>Invoice or not</h3><p>Claude vision separates billing documents from everything else.</p></div>
-  <div class="card"><span class="step">3 · EXTRACT</span><h3>Fields + confidence</h3><p>Structured outputs with a confidence score and source page per field.</p></div>
-  <div class="card"><span class="step">4 · VALIDATE</span><h3>Business rules</h3><p>Totals, dates and confidence thresholds decide what is auto-accepted.</p></div>
-  <div class="card"><span class="step">5 · REVIEW</span><h3>Human queue</h3><p>Low-confidence or failing documents go to a React review UI; every edit is logged.</p></div>
-  <div class="card"><span class="step">6 · EXPORT</span><h3>System of record</h3><p>Accepted invoices land in Postgres and export to CSV or JSON.</p></div>
-</div>
-
-<h2>Handles messy documents</h2>
-<p>Real-world-style inputs the pipeline was tried on. Click an image to see it full size.</p>
-<div class="grid">
-  <figure><a href="img/messy_invoice_scan.jpg"><img src="img/messy_invoice_scan.jpg" alt="Noisy, skewed scan of a letter-style invoice" loading="lazy"></a>
-    <figcaption><b>Skewed scan of a chatty letter.</b> Charges written as sentences; extracted to 2,379.35 CAD and auto-accepted.</figcaption></figure>
-  <figure><a href="img/numbers_everywhere_invoice.jpg"><img src="img/numbers_everywhere_invoice.jpg" alt="Dense invoice full of decoy numbers" loading="lazy"></a>
-    <figcaption><b>Decoy numbers everywhere.</b> Picks the invoice total of 2,173.44 CAD, not the 2,378.04 account balance.</figcaption></figure>
-  <figure><a href="img/messy_invoice_needs_review.jpg"><img src="img/messy_invoice_needs_review.jpg" alt="Informal email invoice with a crossed-out price" loading="lazy"></a>
-    <figcaption><b>Informal email, sent to review.</b> Line items sum to 594.99 but the stated subtotal is 619.99, so a human checks it.</figcaption></figure>
-  <figure><a href="img/invoice_003_scan.jpg"><img src="img/invoice_003_scan.jpg" alt="Synthetic scanned invoice" loading="lazy"></a>
-    <figcaption><b>Synthetic scan.</b> One of 25 generated invoices with ground truth, used for accuracy evaluation.</figcaption></figure>
-</div>
-
-<h2>Measured, not assumed</h2>
-<p>An evaluation harness scores field-level accuracy, document accuracy, straight-through rate, and how many auto-accepted documents contain errors, with breakdowns by template and by clean PDF vs. scan.</p>
-
-<h2>Try it</h2>
-<pre>git clone https://github.com/sanamang/invoice-extraction-pipeline.git
-cd invoice-extraction-pipeline
-python3 -m venv .venv &amp;&amp; source .venv/bin/activate
-pip install -e ".[dev]"
-cp .env.example .env     # add your ANTHROPIC_API_KEY
-docker compose up -d
-uvicorn invoice_pipeline.api.main:app --port 8000</pre>
-<p>The review UI needs the FastAPI backend and a Claude API key, so it runs locally rather than on this page.</p>
-
-<footer>Built with Python, FastAPI, SQLAlchemy, Postgres, the Anthropic SDK, and React + Vite.</footer>
-</main>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <title>Invoice Review Queue</title>
+    <script type="module" crossorigin src="./assets/index-BmN3IEN0.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-COahZ5Aq.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
 </html>

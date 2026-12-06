@@ -1,3 +1,4 @@
+import { DEMO, exportUrl } from '../api'
 import Icon from './Icon'
 
 const EXPORTS = [
@@ -24,13 +25,21 @@ export default function NavSidebar({ status, onStatusChange, counts }) {
 
       <div className="nav-section">Exports</div>
       {EXPORTS.map(({ file, label }) => (
-        <a key={file} className="nav-item" href={`/api/export/${file}`} download>
+        <a key={file} className="nav-item" href={exportUrl(file)} download>
           <Icon name="download" size={18} />
           <span>{label}</span>
         </a>
       ))}
 
-      <p className="nav-footnote">Exports include accepted invoices only.</p>
+      <p className="nav-footnote">
+        Exports include accepted invoices only.
+        {DEMO && (
+          <>
+            <br />
+            <a href="about.html">About this project</a> · <a href="https://github.com/sanamang/invoice-extraction-pipeline">GitHub</a>
+          </>
+        )}
+      </p>
     </nav>
   )
 }
